@@ -5,7 +5,7 @@ priv struct Reader {
 }
 
 ///|
-fn Reader::new(src : String) -> Reader {
+fn Reader::Reader(src : String) -> Reader {
   { src, index: 0, }
 }
 
@@ -180,7 +180,7 @@ fn parse_program(
   src : String,
   rt : Runtime,
 ) -> Array[LispExpr] raise ParseError {
-  let reader = Reader::new(src)
+  let reader = Reader(src)
   let exprs : Array[LispExpr] = []
   while true {
     match read_expr_opt(reader, rt) {

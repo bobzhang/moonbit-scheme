@@ -9,7 +9,7 @@ pub fn eval_program(src : String) -> LispExpr raise {
 
 ///|
 pub fn eval_program_all(src : String) -> Array[LispExpr] raise {
-  let rt = Runtime::new()
+  let rt = Runtime()
   let exprs = parse_program(src, rt)
   let compile_env : CompileEnv = []
   let runtime_env : Env = []
