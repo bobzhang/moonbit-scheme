@@ -5,7 +5,7 @@ priv struct Runtime {
 }
 
 ///|
-fn Runtime::new() -> Runtime {
+fn Runtime::Runtime() -> Runtime {
   let symbols : Map[String, Symbol] = Map([])
   let t_symbol = Symbol::{
     name: "t",
